@@ -87,6 +87,15 @@ header.scrolled{box-shadow:0 12px 35px #0008;background:#10100ef5}
 .chat-form input{min-width:0;flex:1;background:#0e0f0d;color:white;border:1px solid #4a463d;padding:11px;font:12px Cairo}
 .chat-form button{background:var(--gold);color:#171611;border:0;padding:0 14px;font-weight:900;cursor:pointer}
 .chat-note{font-size:9px;color:#888174;padding:0 14px 12px}
+
+/* V7 visual refresh */
+.hero{min-height:740px;gap:6vw}.hero h1{font-size:clamp(52px,7vw,94px);line-height:1.08;letter-spacing:-2px}.hero .lead{font-size:16px;max-width:590px}.visual{height:570px;border:0;box-shadow:0 30px 90px #0008}.visual img{filter:brightness(.76);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.visual:hover img{transform:scale(1.055)}.visual:before{inset:18px;border-color:#e0c49388}.visual-label strong{font-size:clamp(32px,4.5vw,56px)}
+#visual-gallery{background:linear-gradient(180deg,#151612,#10100e)}.inspiration-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.inspiration-grid figure{margin:0;position:relative;overflow:hidden;background:#222;min-height:230px;border:1px solid #ffffff16}.inspiration-grid figure:nth-child(3n+1){grid-row:span 2}.inspiration-grid img{width:100%;height:100%;min-height:230px;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:brightness(.8)}.inspiration-grid figure:hover img{transform:scale(1.07);filter:brightness(1)}.inspiration-grid figcaption{position:absolute;bottom:0;inset-inline:0;padding:25px 15px 14px;background:linear-gradient(transparent,#000c);font:800 10px Manrope;letter-spacing:1.6px;color:#f0d5a4}
+.assistant-launch{padding:15px 22px;box-shadow:0 12px 45px #c6a36b55;animation:assistantPulse 3s infinite}.assistant-launch:before{content:"";position:absolute;inset:-5px;border:1px solid #e0c49366;border-radius:50px;animation:assistantRing 3s infinite}.assistant-head{background:linear-gradient(110deg,#514027,#191a17)}.chat-note{line-height:1.8}
+@keyframes assistantPulse{0%,100%{box-shadow:0 12px 35px #0008}50%{box-shadow:0 12px 45px #c6a36b66}}@keyframes assistantRing{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.12);opacity:0}}
+@media(max-width:850px){.inspiration-grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:auto;padding:55px 0;gap:32px}.visual{height:430px}}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.hero h1{font-size:clamp(46px,13vw,66px)}.visual{height:360px}.inspiration-grid{gap:8px}.inspiration-grid figure,.inspiration-grid img{min-height:170px}.navlinks{gap:12px;overflow:auto;max-width:58vw}.navlinks a{white-space:nowrap}}
+
 @media(max-width:600px){.assistant-launch{right:14px;bottom:14px}.assistant-panel{right:12px;bottom:76px}.visual-label{right:28px;bottom:30px}.contactbox{padding:25px}.gallery-modal{padding:12px}}
 
 </style>
@@ -95,18 +104,18 @@ header.scrolled{box-shadow:0 12px 35px #0008;background:#10100ef5}
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span data-ar="محمد عطا زهران" data-en="MOHAMED ATTA ZAHRAN">محمد عطا زهران</span><span>FURNITURE · RESTAURANTS</span></a>
 <div class="navright">
-<nav class="navlinks"><a href="#about" data-ar="من نحن" data-en="ABOUT">من نحن</a><a href="#services" data-ar="خدماتنا" data-en="SERVICES">خدماتنا</a><a href="#work" data-ar="سابقة الأعمال" data-en="OUR WORK">سابقة الأعمال</a><a href="#contact" data-ar="تواصل معنا" data-en="CONTACT">تواصل معنا</a></nav>
+<nav class="navlinks"><a href="#about" data-ar="من نحن" data-en="ABOUT">من نحن</a><a href="#services" data-ar="خدماتنا" data-en="SERVICES">خدماتنا</a><a href="#work" data-ar="سابقة الأعمال" data-en="OUR WORK">سابقة الأعمال</a><a href="#visual-gallery" data-ar="معرض الصور" data-en="GALLERY">معرض الصور</a><a href="#contact" data-ar="تواصل معنا" data-en="CONTACT">تواصل معنا</a></nav>
 <button class="lang" id="langBtn" type="button" aria-label="Switch language">ENGLISH</button>
 </div></div></header>
 <main id="home">
 <div class="wrap hero">
 <div>
 <div class="kicker" data-ar="أثاث وتجهيز المطاعم والكافيهات" data-en="RESTAURANT & CAFE FURNITURE">أثاث وتجهيز المطاعم والكافيهات</div>
-<h1 data-ar="نصنع مساحة<br><em>تستحق التميّز.</em>" data-en="Spaces made<br><em>to stand out.</em>">نصنع مساحة<br><em>تستحق التميّز.</em></h1>
-<p class="lead" data-ar="ترابيزات وكراسي وتجهيزات أثاث للمطاعم والكافيهات، بالإضافة إلى خدمات الصيانة والتصليح والتجديد. نهتم بالتفاصيل التي تصنع تجربة مختلفة لمكانك." data-en="Tables, chairs and furniture solutions for restaurants and cafés, alongside furniture maintenance, repair and refurbishment. We care about the details that make your space distinctive.">ترابيزات وكراسي وتجهيزات أثاث للمطاعم والكافيهات، بالإضافة إلى خدمات الصيانة والتصليح والتجديد. نهتم بالتفاصيل التي تصنع تجربة مختلفة لمكانك.</p>
+<h1 data-ar="مش مجرد أثاث.<br><em>دي هوية مكانك.</em>" data-en="More than furniture.<br><em>Your place, reimagined.</em>">مش مجرد أثاث.<br><em>دي هوية مكانك.</em></h1>
+<p class="lead" data-ar="من أول ترابيزة لآخر تفصيلة في المكان — بنجهّز أثاث المطاعم والكافيهات، ونجدّد ونرمّم اللي محتاج يرجع بأفضل صورة. شغل عملي، حضور قوي، وتشطيب يليق باسمك." data-en="From the first table to the final detail — restaurant and café furniture, restoration and repair. Practical work, a strong visual identity and finishing made for your space.">من أول ترابيزة لآخر تفصيلة في المكان — بنجهّز أثاث المطاعم والكافيهات، ونجدّد ونرمّم اللي محتاج يرجع بأفضل صورة. شغل عملي، حضور قوي، وتشطيب يليق باسمك.</p>
 <div class="cta"><a class="btn gold" href="#contact" data-ar="ابدأ مشروعك معنا" data-en="START YOUR PROJECT">ابدأ مشروعك معنا</a><a class="btn outline" href="#work" data-ar="اكتشف أعمالنا" data-en="EXPLORE OUR WORK">اكتشف أعمالنا</a></div>
 </div>
-<div class="visual" aria-label="Illustrative restaurant furniture interior"><img src="restaurant-setup.jpg" alt="تصميم داخلي توضيحي لمطعم مجهز بأثاث أنيق"><div class="visual-label"><strong>ATTA ZAHRAN</strong><span>CRAFT · DETAIL · QUALITY</span></div></div>
+<div class="visual" aria-label="Illustrative restaurant furniture interior"><img src="gallery-luxury-restaurant.jpg" alt="صورة إلهامية توضيحية لتصميم مطعم وأثاث فاخر"><div class="visual-label"><strong>ATTA ZAHRAN</strong><span>CRAFT · DETAIL · QUALITY</span></div></div>
 </div>
 <div class="marquee"><div><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span></div></div>
 <section id="about"><div class="wrap aboutgrid">
@@ -126,6 +135,18 @@ header.scrolled{box-shadow:0 12px 35px #0008;background:#10100ef5}
 <article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أكلة سمك"><img src="restaurant-seafood.jpg" alt="صورة توضيحية لأثاث مطعم"><div class="project-top"><span>01</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>أكلة سمك</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
 <article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع Shashlik Turkish"><img src="restaurant-turkish.jpg" alt="صورة توضيحية لتجهيز مطعم"><div class="project-top"><span>02</span><span>TURKISH RESTAURANT</span></div><div class="project-bottom"><h3>Shashlik Turkish</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
 <article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أرض الشام"><img src="restaurant-setup.jpg" alt="صورة توضيحية لتأسيس وتجهيز مطعم"><div class="project-top"><span>03</span><span>RESTAURANT SETUP</span></div><div class="project-bottom"><h3>أرض الشام</h3><p data-ar="أعمال تأسيس وتجهيز" data-en="Restaurant setup work">أعمال تأسيس وتجهيز</p></div></article>
+</div></div></section>
+<section id="visual-gallery"><div class="wrap">
+<div class="head"><div><div class="eyebrow">THE ATTA VISUAL COLLECTION</div><h2 data-ar="تفاصيل بتصنع الفرق." data-en="Details make the difference.">تفاصيل بتصنع الفرق.</h2></div><p data-ar="استكشف أفكارًا متنوعة لتجهيز المطاعم واختيار الترابيزات والكراسي والخامات. الصور دي مرجع بصري إلهامي وليست توثيقًا لمشروعات منفذة." data-en="Explore visual inspiration for restaurant fit-outs, tables, chairs and materials. These images are illustrative references, not documented completed projects.">استكشف أفكارًا متنوعة لتجهيز المطاعم واختيار الترابيزات والكراسي والخامات. الصور دي مرجع بصري إلهامي وليست توثيقًا لمشروعات منفذة.</p></div>
+<div class="inspiration-grid">
+<figure><img src="gallery-luxury-restaurant.jpg" alt="تصميم مطعم بإضاءة دافئة"><figcaption>01 / RESTAURANT MOOD</figcaption></figure>
+<figure><img src="gallery-table-detail.jpg" alt="تفاصيل ترابيزة خشب"><figcaption>02 / TABLE CRAFT</figcaption></figure>
+<figure><img src="gallery-green-booth.jpg" alt="جلسات مطعم بتنجيد أخضر"><figcaption>03 / CUSTOM SEATING</figcaption></figure>
+<figure><img src="gallery-leather-seating.jpg" alt="كراسي جلد وطاولات مطعم"><figcaption>04 / MATERIALS</figcaption></figure>
+<figure><img src="gallery-seafood-space.jpg" alt="تصميم مطعم مأكولات بحرية"><figcaption>05 / RESTAURANT CONCEPT</figcaption></figure>
+<figure><img src="gallery-workshop.jpg" alt="ورشة تصنيع أثاث خشبي"><figcaption>06 / WORKSHOP DETAILS</figcaption></figure>
+<figure><img src="gallery-chair-detail.jpg" alt="تفاصيل كرسي منجد"><figcaption>07 / CHAIR DETAIL</figcaption></figure>
+<figure><img src="gallery-modern-booth.jpg" alt="جلسات مطعم عصرية"><figcaption>08 / MODERN INTERIORS</figcaption></figure>
 </div></div></section>
 
 <section id="why"><div class="wrap">
@@ -154,12 +175,12 @@ header.scrolled{box-shadow:0 12px 35px #0008;background:#10100ef5}
 </div>
 <button class="assistant-launch" id="assistantLaunch" aria-label="افتح المساعد الذكي"><span class="spark">✦</span><span data-ar="اسأل ATTA AI" data-en="ASK ATTA AI">اسأل ATTA AI</span></button>
 <aside class="assistant-panel" id="assistantPanel" aria-label="ATTA AI assistant">
- <div class="assistant-head"><div><strong>ATTA AI</strong><small data-ar="مساعد معلومات وخدمة العملاء" data-en="Customer information assistant">مساعد معلومات وخدمة العملاء</small></div><button id="assistantClose" aria-label="إغلاق">×</button></div>
+ <div class="assistant-head"><div><strong>ATTA AI</strong><small data-ar="مساعدك الذكي — اسأل عن أي خدمة" data-en="Your smart guide — ask about our services">مساعدك الذكي — اسأل عن أي خدمة</small></div><button id="assistantClose" aria-label="إغلاق">×</button></div>
  <div class="chat-messages" id="chatMessages"><div class="chat-msg bot" data-ar="أهلًا بيك في محمد عطا زهران 👋\nأقدر أساعدك تعرف خدماتنا أو تجهّز استفسارك قبل التواصل." data-en="Welcome to Mohamed Atta Zahran 👋\nI can help you explore our services or prepare your enquiry.">أهلًا بيك في محمد عطا زهران 👋
 أقدر أساعدك تعرف خدماتنا أو تجهّز استفسارك قبل التواصل.</div></div>
  <div class="quick-actions"><button data-question="services" data-ar="الخدمات" data-en="Services">الخدمات</button><button data-question="quote" data-ar="طلب عرض سعر" data-en="Request a quote">طلب عرض سعر</button><button data-question="location" data-ar="العنوان" data-en="Location">العنوان</button><button data-question="whatsapp" data-ar="تواصل واتساب" data-en="WhatsApp">تواصل واتساب</button></div>
  <form class="chat-form" id="chatForm"><input id="chatInput" type="text" placeholder="اكتب استفسارك هنا..." autocomplete="off" aria-label="اكتب استفسارك"><button type="submit">إرسال</button></form>
- <div class="chat-note" data-ar="مساعد تجريبي للمعلومات السريعة — للاستفسارات التفصيلية تواصل معنا عبر واتساب." data-en="Quick information assistant — contact us on WhatsApp for detailed enquiries.">مساعد تجريبي للمعلومات السريعة — للاستفسارات التفصيلية تواصل معنا عبر واتساب.</div>
+ <div class="chat-note" data-ar="ATTA AI — مساعد فوري للتعريف بالخدمات وتجهيز استفسارك. عند طلب تسعير أو تفاصيل خاصة، يحوّلك لفريقنا على واتساب." data-en="ATTA AI — instant help with services and enquiries. For project-specific pricing, connect with our team on WhatsApp.">ATTA AI — مساعد فوري للتعريف بالخدمات وتجهيز استفسارك. عند طلب تسعير أو تفاصيل خاصة، يحوّلك لفريقنا على واتساب.</div>
 </aside>
 
 <footer><div class="wrap foot"><span>© <span id="year"></span> MOHAMED ATTA ZAHRAN</span><span>FURNITURE · RESTAURANTS · REFURBISHMENT</span></div></footer>
