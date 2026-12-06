@@ -90,7 +90,7 @@ header.scrolled{box-shadow:0 12px 35px #0008;background:#10100ef5}
 
 /* V7 visual refresh */
 .hero{min-height:740px;gap:6vw}.hero h1{font-size:clamp(52px,7vw,94px);line-height:1.08;letter-spacing:-2px}.hero .lead{font-size:16px;max-width:590px}.visual{height:570px;border:0;box-shadow:0 30px 90px #0008}.visual img{filter:brightness(.76);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.visual:hover img{transform:scale(1.055)}.visual:before{inset:18px;border-color:#e0c49388}.visual-label strong{font-size:clamp(32px,4.5vw,56px)}
-#visual-gallery{background:linear-gradient(180deg,#151612,#10100e)}.inspiration-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.inspiration-grid figure{margin:0;position:relative;overflow:hidden;background:#222;min-height:230px;border:1px solid #ffffff16}.inspiration-grid figure:nth-child(3n+1){grid-row:span 2}.inspiration-grid img{width:100%;height:100%;min-height:230px;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:brightness(.8)}.inspiration-grid figure:hover img{transform:scale(1.07);filter:brightness(1)}.inspiration-grid figcaption{position:absolute;bottom:0;inset-inline:0;padding:25px 15px 14px;background:linear-gradient(transparent,#000c);font:800 10px Manrope;letter-spacing:1.6px;color:#f0d5a4}
+#visual-gallery{background:linear-gradient(180deg,#151612,#10100e)}.inspiration-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.inspiration-grid figure{margin:0;position:relative;overflow:hidden;background:#222;min-height:230px;height:100%;border:1px solid #ffffff16;cursor:zoom-in}.inspiration-grid figure:nth-child(3n+1){grid-row:span 2}.inspiration-grid img{width:100%;height:100%;min-height:230px;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s;filter:brightness(.8)}.inspiration-grid figure:hover img{transform:scale(1.07);filter:brightness(1)}.inspiration-grid figure:nth-child(3n+1){grid-row:span 2}.gallery-controls{justify-content:center;margin-top:12px}.gallery-controls button{min-width:90px}
 .assistant-launch{padding:15px 22px;box-shadow:0 12px 45px #c6a36b55;animation:assistantPulse 3s infinite}.assistant-launch:before{content:"";position:absolute;inset:-5px;border:1px solid #e0c49366;border-radius:50px;animation:assistantRing 3s infinite}.assistant-head{background:linear-gradient(110deg,#514027,#191a17)}.chat-note{line-height:1.8}
 @keyframes assistantPulse{0%,100%{box-shadow:0 12px 35px #0008}50%{box-shadow:0 12px 45px #c6a36b66}}@keyframes assistantRing{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.12);opacity:0}}
 @media(max-width:850px){.inspiration-grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:auto;padding:55px 0;gap:32px}.visual{height:430px}}
@@ -330,28 +330,31 @@ footer{border-top:1px solid #ffffff0b}
 <article class="service"><div class="index">03 / RESTORE</div><h3 data-ar="صيانة وتصليح وتجديد" data-en="Repair & Refurbishment">صيانة وتصليح وتجديد</h3><p data-ar="إصلاح الأثاث وتجديده وترميمه للمساعدة في الحفاظ على جودته ومظهره." data-en="Repairing, refurbishing and restoring furniture to help maintain its quality and appearance.">إصلاح الأثاث وتجديده وترميمه للمساعدة في الحفاظ على جودته ومظهره.</p></article>
 </div></div></section>
 <section id="work"><div class="wrap">
-<div class="head"><div><div class="eyebrow" data-ar="مشاريع مختارة" data-en="SELECTED PROJECTS">مشاريع مختارة</div><h2 data-ar="سابقة الأعمال" data-en="Selected Work">سابقة الأعمال</h2></div><p data-ar="أسماء مشاريع نفذنا لها أعمالًا. الصور المعروضة حاليًا توضيحية، وسيتم استبدالها بصور شغلكم الفعلية." data-en="Selected client projects. Images shown for now are illustrative and can be replaced with your actual project photos.">أسماء مشاريع نفذنا لها أعمالًا. الصور المعروضة حاليًا توضيحية، وسيتم استبدالها بصور شغلكم الفعلية.</p></div>
+<div class="head"><div><div class="eyebrow" data-ar="مشاريع مختارة" data-en="SELECTED PROJECTS">مشاريع مختارة</div><h2 data-ar="سابقة الأعمال" data-en="Selected Work">سابقة الأعمال</h2></div><p data-ar="نماذج من أعمالنا الفعلية في تجهيز المطاعم وتنفيذ الأثاث." data-en="Selected examples of our real restaurant fit-out and furniture work.">نماذج من أعمالنا الفعلية في تجهيز المطاعم وتنفيذ الأثاث.</p></div>
 <div class="projects">
-<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أكلة سمك"><img src="restaurant-seafood.jpg" alt="صورة توضيحية لأثاث مطعم"><div class="project-top"><span>01</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>أكلة سمك</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
-<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع Shashlik Turkish"><img src="restaurant-turkish.jpg" alt="صورة توضيحية لتجهيز مطعم"><div class="project-top"><span>02</span><span>TURKISH RESTAURANT</span></div><div class="project-bottom"><h3>Shashlik Turkish</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
-<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أرض الشام"><img src="restaurant-setup.jpg" alt="صورة توضيحية لتأسيس وتجهيز مطعم"><div class="project-top"><span>03</span><span>RESTAURANT SETUP</span></div><div class="project-bottom"><h3>أرض الشام</h3><p data-ar="أعمال تأسيس وتجهيز" data-en="Restaurant setup work">أعمال تأسيس وتجهيز</p></div></article>
+<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أكلة سمك"><img src="project-aklet-samak.jpg" alt="صورة حقيقية من مشروع أكلة سمك"><div class="project-top"><span>01</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>أكلة سمك</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
+<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع Shaslik"><img src="project-shaslik.jpg" alt="صورة حقيقية من مشروع Shaslik"><div class="project-top"><span>02</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>Shaslik</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
+<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع سفير الشام"><img src="project-safir-alsham.jpg" alt="صورة حقيقية من مشروع سفير الشام"><div class="project-top"><span>03</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>سفير الشام</h3><p data-ar="أعمال تأسيس وتجهيز" data-en="Restaurant setup work">أعمال تأسيس وتجهيز</p></div></article>
 </div></div></section>
 <section id="visual-gallery"><div class="wrap">
-<div class="head"><div><div class="eyebrow">THE ATTA VISUAL COLLECTION</div><h2 data-ar="تفاصيل بتصنع الفرق." data-en="Details make the difference.">تفاصيل بتصنع الفرق.</h2></div><p data-ar="استكشف أفكارًا متنوعة لتجهيز المطاعم واختيار الترابيزات والكراسي والخامات. الصور دي مرجع بصري إلهامي وليست توثيقًا لمشروعات منفذة." data-en="Explore visual inspiration for restaurant fit-outs, tables, chairs and materials. These images are illustrative references, not documented completed projects.">استكشف أفكارًا متنوعة لتجهيز المطاعم واختيار الترابيزات والكراسي والخامات. الصور دي مرجع بصري إلهامي وليست توثيقًا لمشروعات منفذة.</p></div>
+<div class="head"><div><div class="eyebrow">OUR REAL WORK</div><h2 data-ar="معرض الشغل" data-en="Our Work Gallery">معرض الشغل</h2></div></div>
 <div class="inspiration-grid">
-<figure><img src="gallery-luxury-restaurant.jpg" alt="تصميم مطعم بإضاءة دافئة"><figcaption>01 / RESTAURANT MOOD</figcaption></figure>
-<figure><img src="gallery-table-detail.jpg" alt="تفاصيل ترابيزة خشب"><figcaption>02 / TABLE CRAFT</figcaption></figure>
-<figure><img src="gallery-green-booth.jpg" alt="جلسات مطعم بتنجيد أخضر"><figcaption>03 / CUSTOM SEATING</figcaption></figure>
-<figure><img src="gallery-leather-seating.jpg" alt="كراسي جلد وطاولات مطعم"><figcaption>04 / MATERIALS</figcaption></figure>
-<figure><img src="gallery-seafood-space.jpg" alt="تصميم مطعم مأكولات بحرية"><figcaption>05 / RESTAURANT CONCEPT</figcaption></figure>
-<figure><img src="gallery-workshop.jpg" alt="ورشة تصنيع أثاث خشبي"><figcaption>06 / WORKSHOP DETAILS</figcaption></figure>
-<figure><img src="gallery-chair-detail.jpg" alt="تفاصيل كرسي منجد"><figcaption>07 / CHAIR DETAIL</figcaption></figure>
-<figure><img src="gallery-modern-booth.jpg" alt="جلسات مطعم عصرية"><figcaption>08 / MODERN INTERIORS</figcaption></figure>
+<figure><img src="work-gallery-01.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-02.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-03.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-04.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-05.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-06.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-07.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-08.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-09.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-10.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
+<figure><img src="work-gallery-11.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
 </div></div></section>
 
 
-<section class="showcase-rail" aria-label="ATTA visual showcase"><div class="wrap"><div class="rail-head"><span class="eyebrow">CRAFTED FOR HOSPITALITY</span><span data-ar="تفاصيل وخامات ومساحات ملهمة" data-en="Details, materials and inspiring spaces">تفاصيل وخامات ومساحات ملهمة</span></div></div><div class="rail-track"><figure><img src="gallery-table-detail.jpg" alt="تفاصيل طاولة خشبية"><figcaption>TABLE DETAILS</figcaption></figure><figure><img src="gallery-green-booth.jpg" alt="جلسات مطعم"><figcaption>TAILORED SEATING</figcaption></figure><figure><img src="gallery-chair-detail.jpg" alt="تفاصيل كرسي"><figcaption>CHAIR CRAFT</figcaption></figure><figure><img src="gallery-luxury-restaurant.jpg" alt="تصميم مطعم"><figcaption>HOSPITALITY SPACES</figcaption></figure><figure><img src="gallery-workshop.jpg" alt="ورشة أثاث"><figcaption>WORKSHOP</figcaption></figure><figure><img src="gallery-leather-seating.jpg" alt="جلسات جلد"><figcaption>MATERIALS</figcaption></figure></div></section>
-<section class="compare-section"><div class="wrap"><div class="head"><div><div class="eyebrow">DETAILS IN FOCUS</div><h2 data-ar="شوف التفاصيل عن قرب." data-en="See the details up close.">شوف التفاصيل عن قرب.</h2></div><p data-ar="اسحب المؤشر لمقارنة صورتين إلهاميتين للخامات والتصميم. الصور هنا توضيحية وليست حالة قبل وبعد لمشروع منفذ." data-en="Drag the slider to compare two inspirational material and design images. These are illustrative images, not a documented before-and-after project.">اسحب المؤشر لمقارنة صورتين إلهاميتين للخامات والتصميم. الصور هنا توضيحية وليست حالة قبل وبعد لمشروع منفذ.</p></div><div class="compare-box" id="compareBox"><img class="compare-base" src="gallery-luxury-restaurant.jpg" alt="تصميم داخلي لمطعم"><div class="compare-overlay" id="compareOverlay"><img src="gallery-table-detail.jpg" alt="تفاصيل طاولة خشبية"></div><div class="compare-line" id="compareLine"><span>↔</span></div><input id="compareRange" type="range" min="8" max="92" value="50" aria-label="قارن بين الصورتين"></div><div class="compare-labels"><span data-ar="تصميم المساحة" data-en="SPACE DESIGN">تصميم المساحة</span><span data-ar="تفاصيل الخامات" data-en="MATERIAL DETAILS">تفاصيل الخامات</span></div></div></section>
+
+
 
 <section id="why"><div class="wrap">
 <div class="head"><div><div class="eyebrow" data-ar="لماذا تختارنا" data-en="WHY ATTA ZAHRAN">لماذا تختارنا</div><h2 data-ar="شغل يهتم بالتفاصيل." data-en="Work that cares about details.">شغل يهتم بالتفاصيل.</h2></div><p data-ar="من أول اختيار التصميم لحد آخر لمسة في التنفيذ، هدفنا إن الأثاث يخدم المكان ويكمل هويته." data-en="From the first design choice to the final finish, our goal is furniture that serves the space and completes its identity.">من أول اختيار التصميم لحد آخر لمسة في التنفيذ، هدفنا إن الأثاث يخدم المكان ويكمل هويته.</p></div>
@@ -373,8 +376,8 @@ footer{border-top:1px solid #ffffff0b}
 
 <div class="gallery-modal" id="galleryModal" aria-modal="true" role="dialog" aria-label="معرض الأعمال">
  <div class="gallery-frame"><button class="gallery-close" id="galleryClose" aria-label="إغلاق">×</button>
- <img id="galleryImage" src="restaurant-seafood.jpg" alt="صورة من سابقة الأعمال">
- <div class="gallery-caption"><strong id="galleryTitle">أكلة سمك</strong><div class="gallery-controls"><button id="galleryPrev">السابق</button><button id="galleryNext">التالي</button></div></div>
+ <img id="galleryImage" src="work-gallery-01.jpg" alt="صورة من معرض الأعمال">
+ <div class="gallery-controls"><button id="galleryPrev">السابق</button><button id="galleryNext">التالي</button></div>
  </div>
 </div>
 
@@ -420,21 +423,21 @@ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
 revealTargets.forEach(el=>revealObserver.observe(el));
 window.addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled',window.scrollY>20),{passive:true});
 
-// Project lightbox
-const projects=[...document.querySelectorAll('.project')].map((el)=>({
- src:el.querySelector('img').getAttribute('src'),
- title:el.querySelector('h3').textContent
-}));
+// Project and real-work gallery lightbox
+const projectItems=[...document.querySelectorAll('.project')].map(el=>({src:el.querySelector('img').getAttribute('src'),title:el.querySelector('h3').textContent}));
+const workItems=[...document.querySelectorAll('.inspiration-grid figure img')].map(el=>({src:el.getAttribute('src'),title:''}));
+const allGalleryItems=[...projectItems,...workItems];
 let galleryIndex=0;
 const modal=document.getElementById('galleryModal');
-function showGallery(i){galleryIndex=(i+projects.length)%projects.length;document.getElementById('galleryImage').src=projects[galleryIndex].src;document.getElementById('galleryTitle').textContent=projects[galleryIndex].title;modal.classList.add('open');document.body.style.overflow='hidden';}
+function showGallery(i){galleryIndex=(i+allGalleryItems.length)%allGalleryItems.length;document.getElementById('galleryImage').src=allGalleryItems[galleryIndex].src;modal.classList.add('open');document.body.style.overflow='hidden';}
 function closeGallery(){modal.classList.remove('open');document.body.style.overflow='';}
 document.querySelectorAll('.project').forEach((el,i)=>{el.addEventListener('click',()=>showGallery(i));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showGallery(i);}});});
-document.querySelectorAll('.inspiration-grid figure').forEach((el)=>{el.addEventListener('click',()=>{projects.push({src:el.querySelector('img').getAttribute('src'),title:el.querySelector('figcaption').textContent});showGallery(projects.length-1);});});
+document.querySelectorAll('.inspiration-grid figure').forEach((el,i)=>{el.addEventListener('click',()=>showGallery(projectItems.length+i));});
 document.getElementById('galleryClose').addEventListener('click',closeGallery);
 document.getElementById('galleryPrev').addEventListener('click',()=>showGallery(galleryIndex-1));
 document.getElementById('galleryNext').addEventListener('click',()=>showGallery(galleryIndex+1));
 modal.addEventListener('click',e=>{if(e.target===modal)closeGallery();});
+document.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape')closeGallery();if(e.key==='ArrowLeft')showGallery(galleryIndex+1);if(e.key==='ArrowRight')showGallery(galleryIndex-1);});
 
 // ATTA AI: local guided answers + WhatsApp handoff (no external AI service configured)
 const panel=document.getElementById('assistantPanel');
