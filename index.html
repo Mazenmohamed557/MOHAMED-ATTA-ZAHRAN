@@ -24,6 +24,71 @@ section{padding:100px 0;border-bottom:1px solid #ffffff12}.head{display:flex;ali
 footer{padding:28px 0;color:#827d73;font:700 9px Manrope;letter-spacing:1.4px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 body.en{font-family:Manrope,"Cairo",sans-serif}body.en .hero h1{letter-spacing:-2px}body.en .lead,body.en .head p,body.en .service p,body.en .about p,body.en .project p,body.en .contactbox p{line-height:1.9}body.en .visual-label{right:auto;left:42px}body.en .project-top{letter-spacing:2px}
 @media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:32px;padding:55px 0 65px}.visual{height:350px}.table-shape{transform:scale(.78) skewY(-12deg);transform-origin:left top;left:13%;top:23%}.chair{top:48%}.services,.projects{grid-template-columns:1fr}.aboutgrid{grid-template-columns:1fr;gap:28px}.aboutvisual{height:230px}.head{display:block}.head p{margin-top:14px}.contactbox{display:block;padding:30px}.phones{margin-top:22px}.marquee div{justify-content:flex-start;min-width:800px}}
+
+/* V6 premium motion + assistant */
+:root{scroll-padding-top:90px}
+::selection{background:var(--gold);color:#171611}
+body{overflow-x:hidden}
+header{transition:background .3s,box-shadow .3s}
+header.scrolled{box-shadow:0 12px 35px #0008;background:#10100ef5}
+.hero{isolation:isolate}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:#c6a36b0b;filter:blur(3px);z-index:-1;top:8%;right:-17%;animation:halo 9s ease-in-out infinite alternate}
+.visual{box-shadow:0 25px 80px #0007;transform:translateZ(0)}
+.visual img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .8s}
+.visual:hover img{transform:scale(1.055);filter:brightness(.78)}
+.visual-label strong{animation:labelGlow 4s ease-in-out infinite alternate}
+.marquee div{width:max-content;animation:marqueeMove 32s linear infinite}
+.marquee:hover div{animation-play-state:paused}
+.service,.project,.aboutvisual,.contactbox{transition:transform .45s,border-color .45s,box-shadow .45s}
+.service:hover{transform:translateY(-8px);border-color:#c6a36b88;box-shadow:0 22px 45px #0005}
+.service:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,#c6a36b12 48%,transparent 75%);transform:translateX(-120%);transition:transform .8s}
+.service:hover:before{transform:translateX(120%)}
+.project{cursor:pointer}
+.project:hover{transform:translateY(-6px);border-color:#c6a36b88;box-shadow:0 25px 50px #0006}
+.aboutvisual{overflow:hidden}
+.aboutvisual:after{content:"";position:absolute;width:140%;height:1px;background:#dfc18c88;transform:rotate(-35deg);animation:scan 7s linear infinite}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.hero .kicker,.hero h1,.hero .lead,.hero .cta{animation:rise .8s both}
+.hero h1{animation-delay:.12s}.hero .lead{animation-delay:.24s}.hero .cta{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes halo{to{transform:translate(-50px,35px) scale(1.12)}}
+@keyframes labelGlow{to{text-shadow:0 0 25px #dfc18c66}}
+@keyframes marqueeMove{to{transform:translateX(-50%)}}
+@keyframes scan{0%{top:-120%;left:-20%}100%{top:150%;left:30%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+/* interactive gallery */
+.gallery-modal{position:fixed;inset:0;background:#080907f2;z-index:100;display:none;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(14px)}
+.gallery-modal.open{display:flex}
+.gallery-frame{width:min(980px,94vw);position:relative}
+.gallery-frame img{width:100%;height:min(72vh,650px);object-fit:contain;background:#111}
+.gallery-caption{display:flex;justify-content:space-between;align-items:center;color:var(--gold2);padding:14px 3px;font-size:13px}
+.gallery-controls{display:flex;gap:10px}
+.gallery-controls button,.gallery-close{border:1px solid #8e7957;background:#171611;color:#f2e7d1;padding:10px 15px;cursor:pointer}
+.gallery-close{position:absolute;top:-48px;left:0;font-size:22px}
+.project:focus-visible,.btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+/* smart assistant */
+.assistant-launch{position:fixed;bottom:22px;right:22px;z-index:80;border:1px solid #e0c493;background:linear-gradient(135deg,#e0c493,#ad8750);color:#171611;border-radius:50px;padding:13px 19px;font-weight:900;box-shadow:0 12px 35px #0008;cursor:pointer;display:flex;gap:10px;align-items:center;transition:.25s}
+.assistant-launch:hover{transform:translateY(-4px);box-shadow:0 18px 42px #0009}
+.assistant-launch .spark{font-size:18px}
+.assistant-panel{position:fixed;right:22px;bottom:88px;width:min(370px,calc(100vw - 30px));height:510px;max-height:calc(100vh - 120px);z-index:81;background:#171815;border:1px solid #9c8054;box-shadow:0 25px 80px #000b;display:none;flex-direction:column}
+.assistant-panel.open{display:flex;animation:rise .25s both}
+.assistant-head{padding:17px 18px;background:linear-gradient(110deg,#332a1c,#191a17);display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff19}
+.assistant-head strong{color:var(--gold2);font:800 14px Manrope;letter-spacing:1px}
+.assistant-head small{display:block;color:#b7ad9d;font-size:10px;margin-top:4px}
+.assistant-head button{background:none;border:0;color:#eee;font-size:23px;cursor:pointer}
+.chat-messages{padding:16px;overflow:auto;display:flex;flex-direction:column;gap:11px;flex:1}
+.chat-msg{max-width:88%;padding:11px 13px;font-size:12px;line-height:1.9;white-space:pre-line}
+.chat-msg.bot{background:#24251f;border:1px solid #ffffff12;align-self:flex-start}
+.chat-msg.user{background:#8f7044;color:#fff;align-self:flex-end}
+.quick-actions{display:flex;gap:7px;flex-wrap:wrap;padding:0 13px 12px}
+.quick-actions button{font:700 10px Cairo;border:1px solid #786344;background:#201f19;color:var(--gold2);padding:7px 10px;cursor:pointer}
+.chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid #ffffff19}
+.chat-form input{min-width:0;flex:1;background:#0e0f0d;color:white;border:1px solid #4a463d;padding:11px;font:12px Cairo}
+.chat-form button{background:var(--gold);color:#171611;border:0;padding:0 14px;font-weight:900;cursor:pointer}
+.chat-note{font-size:9px;color:#888174;padding:0 14px 12px}
+@media(max-width:600px){.assistant-launch{right:14px;bottom:14px}.assistant-panel{right:12px;bottom:76px}.visual-label{right:28px;bottom:30px}.contactbox{padding:25px}.gallery-modal{padding:12px}}
+
 </style>
 </head>
 <body>
@@ -43,7 +108,7 @@ body.en{font-family:Manrope,"Cairo",sans-serif}body.en .hero h1{letter-spacing:-
 </div>
 <div class="visual" aria-label="Illustrative restaurant furniture interior"><img src="restaurant-setup.jpg" alt="تصميم داخلي توضيحي لمطعم مجهز بأثاث أنيق"><div class="visual-label"><strong>ATTA ZAHRAN</strong><span>CRAFT · DETAIL · QUALITY</span></div></div>
 </div>
-<div class="marquee"><div><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span></div></div>
+<div class="marquee"><div><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span></div></div>
 <section id="about"><div class="wrap aboutgrid">
 <div class="aboutvisual"><b>ATTA ZAHRAN</b></div>
 <div class="about"><div class="eyebrow" data-ar="عن العلامة" data-en="THE BRAND">عن العلامة</div><h2 data-ar="خبرة في تفاصيل المكان." data-en="A focus on every detail.">خبرة في تفاصيل المكان.</h2><p data-ar="محمد عطا زهران يقدم خدمات أثاث وتجهيز المطاعم والكافيهات، بداية من الترابيزات والكراسي وحتى الصيانة والتصليح والتجديد. نؤمن أن الأثاث الجيد يجمع بين الشكل العملي والاهتمام بالتفاصيل." data-en="Mohamed Atta Zahran provides furniture solutions for restaurants and cafés, from tables and chairs to maintenance, repair and refurbishment. We believe good furniture brings together practical function and attention to detail.">محمد عطا زهران يقدم خدمات أثاث وتجهيز المطاعم والكافيهات، بداية من الترابيزات والكراسي وحتى الصيانة والتصليح والتجديد. نؤمن أن الأثاث الجيد يجمع بين الشكل العملي والاهتمام بالتفاصيل.</p></div>
@@ -58,9 +123,17 @@ body.en{font-family:Manrope,"Cairo",sans-serif}body.en .hero h1{letter-spacing:-
 <section id="work"><div class="wrap">
 <div class="head"><div><div class="eyebrow" data-ar="مشاريع مختارة" data-en="SELECTED PROJECTS">مشاريع مختارة</div><h2 data-ar="سابقة الأعمال" data-en="Selected Work">سابقة الأعمال</h2></div><p data-ar="أسماء مشاريع نفذنا لها أعمالًا. الصور المعروضة حاليًا توضيحية، وسيتم استبدالها بصور شغلكم الفعلية." data-en="Selected client projects. Images shown for now are illustrative and can be replaced with your actual project photos.">أسماء مشاريع نفذنا لها أعمالًا. الصور المعروضة حاليًا توضيحية، وسيتم استبدالها بصور شغلكم الفعلية.</p></div>
 <div class="projects">
-<article class="project"><img src="restaurant-seafood.jpg" alt="صورة توضيحية لأثاث مطعم"><div class="project-top"><span>01</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>أكلة سمك</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
-<article class="project"><img src="restaurant-turkish.jpg" alt="صورة توضيحية لتجهيز مطعم"><div class="project-top"><span>02</span><span>TURKISH RESTAURANT</span></div><div class="project-bottom"><h3>Shashlik Turkish</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
-<article class="project"><img src="restaurant-setup.jpg" alt="صورة توضيحية لتأسيس وتجهيز مطعم"><div class="project-top"><span>03</span><span>RESTAURANT SETUP</span></div><div class="project-bottom"><h3>أرض الشام</h3><p data-ar="أعمال تأسيس وتجهيز" data-en="Restaurant setup work">أعمال تأسيس وتجهيز</p></div></article>
+<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أكلة سمك"><img src="restaurant-seafood.jpg" alt="صورة توضيحية لأثاث مطعم"><div class="project-top"><span>01</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>أكلة سمك</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
+<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع Shashlik Turkish"><img src="restaurant-turkish.jpg" alt="صورة توضيحية لتجهيز مطعم"><div class="project-top"><span>02</span><span>TURKISH RESTAURANT</span></div><div class="project-bottom"><h3>Shashlik Turkish</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
+<article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أرض الشام"><img src="restaurant-setup.jpg" alt="صورة توضيحية لتأسيس وتجهيز مطعم"><div class="project-top"><span>03</span><span>RESTAURANT SETUP</span></div><div class="project-bottom"><h3>أرض الشام</h3><p data-ar="أعمال تأسيس وتجهيز" data-en="Restaurant setup work">أعمال تأسيس وتجهيز</p></div></article>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<div class="head"><div><div class="eyebrow" data-ar="لماذا تختارنا" data-en="WHY ATTA ZAHRAN">لماذا تختارنا</div><h2 data-ar="شغل يهتم بالتفاصيل." data-en="Work that cares about details.">شغل يهتم بالتفاصيل.</h2></div><p data-ar="من أول اختيار التصميم لحد آخر لمسة في التنفيذ، هدفنا إن الأثاث يخدم المكان ويكمل هويته." data-en="From the first design choice to the final finish, our goal is furniture that serves the space and completes its identity.">من أول اختيار التصميم لحد آخر لمسة في التنفيذ، هدفنا إن الأثاث يخدم المكان ويكمل هويته.</p></div>
+<div class="services">
+<article class="service"><div class="index">01 / DETAILS</div><h3 data-ar="اهتمام بالتفاصيل" data-en="Attention to Detail">اهتمام بالتفاصيل</h3><p data-ar="نهتم بالتناسق والتشطيب العملي بما يناسب طبيعة الاستخدام." data-en="We focus on coherent design and practical finishing for everyday use.">نهتم بالتناسق والتشطيب العملي بما يناسب طبيعة الاستخدام.</p></article>
+<article class="service"><div class="index">02 / CUSTOM</div><h3 data-ar="حلول حسب احتياجك" data-en="Made for Your Needs">حلول حسب احتياجك</h3><p data-ar="نناقش احتياجات مشروعك ونساعدك تختار الحل المناسب للمساحة." data-en="We discuss your project needs and help find a suitable solution for your space.">نناقش احتياجات مشروعك ونساعدك تختار الحل المناسب للمساحة.</p></article>
+<article class="service"><div class="index">03 / CARE</div><h3 data-ar="خدمة بعد التنفيذ" data-en="Care & Restoration">خدمة بعد التنفيذ</h3><p data-ar="إمكانية التواصل بخصوص الصيانة والتصليح وتجديد الأثاث." data-en="Get in touch for furniture maintenance, repairs and refurbishment.">إمكانية التواصل بخصوص الصيانة والتصليح وتجديد الأثاث.</p></article>
 </div></div></section>
 <section id="contact"><div class="wrap"><div class="contactbox">
 <div><div class="eyebrow" data-ar="لنتحدث عن مشروعك" data-en="LET'S TALK">لنتحدث عن مشروعك</div><h2 data-ar="جاهز تبدأ؟" data-en="Ready to get started?">جاهز تبدأ؟</h2><p data-ar="تواصل معنا للاستفسار عن الخدمات ومناقشة احتياج مشروعك." data-en="Get in touch to discuss your project and ask about our services.">تواصل معنا للاستفسار عن الخدمات ومناقشة احتياج مشروعك.</p></div>
@@ -72,7 +145,25 @@ body.en{font-family:Manrope,"Cairo",sans-serif}body.en .hero h1{letter-spacing:-
 </div>
 </div></div></section>
 </main>
+
+<div class="gallery-modal" id="galleryModal" aria-modal="true" role="dialog" aria-label="معرض الأعمال">
+ <div class="gallery-frame"><button class="gallery-close" id="galleryClose" aria-label="إغلاق">×</button>
+ <img id="galleryImage" src="restaurant-seafood.jpg" alt="صورة من سابقة الأعمال">
+ <div class="gallery-caption"><strong id="galleryTitle">أكلة سمك</strong><div class="gallery-controls"><button id="galleryPrev">السابق</button><button id="galleryNext">التالي</button></div></div>
+ </div>
+</div>
+<button class="assistant-launch" id="assistantLaunch" aria-label="افتح المساعد الذكي"><span class="spark">✦</span><span data-ar="اسأل ATTA AI" data-en="ASK ATTA AI">اسأل ATTA AI</span></button>
+<aside class="assistant-panel" id="assistantPanel" aria-label="ATTA AI assistant">
+ <div class="assistant-head"><div><strong>ATTA AI</strong><small data-ar="مساعد معلومات وخدمة العملاء" data-en="Customer information assistant">مساعد معلومات وخدمة العملاء</small></div><button id="assistantClose" aria-label="إغلاق">×</button></div>
+ <div class="chat-messages" id="chatMessages"><div class="chat-msg bot" data-ar="أهلًا بيك في محمد عطا زهران 👋\nأقدر أساعدك تعرف خدماتنا أو تجهّز استفسارك قبل التواصل." data-en="Welcome to Mohamed Atta Zahran 👋\nI can help you explore our services or prepare your enquiry.">أهلًا بيك في محمد عطا زهران 👋
+أقدر أساعدك تعرف خدماتنا أو تجهّز استفسارك قبل التواصل.</div></div>
+ <div class="quick-actions"><button data-question="services" data-ar="الخدمات" data-en="Services">الخدمات</button><button data-question="quote" data-ar="طلب عرض سعر" data-en="Request a quote">طلب عرض سعر</button><button data-question="location" data-ar="العنوان" data-en="Location">العنوان</button><button data-question="whatsapp" data-ar="تواصل واتساب" data-en="WhatsApp">تواصل واتساب</button></div>
+ <form class="chat-form" id="chatForm"><input id="chatInput" type="text" placeholder="اكتب استفسارك هنا..." autocomplete="off" aria-label="اكتب استفسارك"><button type="submit">إرسال</button></form>
+ <div class="chat-note" data-ar="مساعد تجريبي للمعلومات السريعة — للاستفسارات التفصيلية تواصل معنا عبر واتساب." data-en="Quick information assistant — contact us on WhatsApp for detailed enquiries.">مساعد تجريبي للمعلومات السريعة — للاستفسارات التفصيلية تواصل معنا عبر واتساب.</div>
+</aside>
+
 <footer><div class="wrap foot"><span>© <span id="year"></span> MOHAMED ATTA ZAHRAN</span><span>FURNITURE · RESTAURANTS · REFURBISHMENT</span></div></footer>
+
 <script>
 const btn=document.getElementById('langBtn');
 let lang='ar';
@@ -82,8 +173,75 @@ function setLanguage(next){
  document.body.classList.toggle('en',en);
  document.querySelectorAll('[data-ar][data-en]').forEach(el=>{el.innerHTML=en?el.dataset.en:el.dataset.ar;});
  btn.textContent=en?'العربية':'ENGLISH';
+ document.getElementById('chatInput').placeholder=en?'Type your question...':'اكتب استفسارك هنا...';
 }
 btn.addEventListener('click',()=>setLanguage(lang==='ar'?'en':'ar'));
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Scroll reveals and sticky header state
+const revealTargets=document.querySelectorAll('section,.service,.project,.aboutvisual,.contactbox,.marquee');
+revealTargets.forEach(el=>el.classList.add('reveal'));
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}
+}),{threshold:.12});
+revealTargets.forEach(el=>revealObserver.observe(el));
+window.addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled',window.scrollY>20),{passive:true});
+
+// Project lightbox
+const projects=[...document.querySelectorAll('.project')].map((el)=>({
+ src:el.querySelector('img').getAttribute('src'),
+ title:el.querySelector('h3').textContent
+}));
+let galleryIndex=0;
+const modal=document.getElementById('galleryModal');
+function showGallery(i){galleryIndex=(i+projects.length)%projects.length;document.getElementById('galleryImage').src=projects[galleryIndex].src;document.getElementById('galleryTitle').textContent=projects[galleryIndex].title;modal.classList.add('open');document.body.style.overflow='hidden';}
+function closeGallery(){modal.classList.remove('open');document.body.style.overflow='';}
+document.querySelectorAll('.project').forEach((el,i)=>{el.addEventListener('click',()=>showGallery(i));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showGallery(i);}});});
+document.getElementById('galleryClose').addEventListener('click',closeGallery);
+document.getElementById('galleryPrev').addEventListener('click',()=>showGallery(galleryIndex-1));
+document.getElementById('galleryNext').addEventListener('click',()=>showGallery(galleryIndex+1));
+modal.addEventListener('click',e=>{if(e.target===modal)closeGallery();});
+
+// ATTA AI: local guided answers + WhatsApp handoff (no external AI service configured)
+const panel=document.getElementById('assistantPanel');
+const messages=document.getElementById('chatMessages');
+const input=document.getElementById('chatInput');
+document.getElementById('assistantLaunch').addEventListener('click',()=>panel.classList.toggle('open'));
+document.getElementById('assistantClose').addEventListener('click',()=>panel.classList.remove('open'));
+function addMessage(text,who){const el=document.createElement('div');el.className='chat-msg '+who;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight;}
+function answerQuestion(raw){
+ const q=raw.toLowerCase();
+ const en=lang==='en';
+ if(/خدم|ترابيز|كراس|تجهيز|services|table|chair|furniture/.test(q)){
+  return en?'We provide restaurant and café tables and chairs, furniture setup, plus maintenance, repair and refurbishment.':'بنقدم ترابيزات وكراسي للمطاعم والكافيهات، وتأسيس وتجهيز الأثاث، وكمان الصيانة والتصليح والتجديد.';
+ }
+ if(/عنوان|مكان|لوكيشن|location|address|where/.test(q)){
+  return en?'Our workshop: Ard El Lewa – Mohandessin, Madraset Khattab Street.':'عنوان الورشة: أرض اللواء – المهندسين، شارع مدرسة خطاب.';
+ }
+ if(/سعر|تكلف|عرض|quote|price|cost/.test(q)){
+  return en?'Prices depend on the type, quantity and specifications. Send your project details on WhatsApp and the team can follow up.':'السعر بيتحدد حسب نوع الأثاث والكمية والمقاسات والتفاصيل. ابعتلنا تفاصيل مشروعك على واتساب علشان نتابع معاك.';
+ }
+ if(/واتس|تواصل|كلم|whatsapp|contact/.test(q)){
+  return en?'Choose a WhatsApp number below to continue with the team.':'تقدر تكمل مع فريقنا مباشرة من خلال أحد أرقام واتساب الموجودة هنا.';
+ }
+ return en?'I can help with services, furniture setup, repairs, location or quote requests. For a specific project, send the details to our WhatsApp team.':'أقدر أساعدك في الخدمات وتجهيز الأثاث والصيانة والعنوان وطلبات عروض الأسعار. لو عندك مشروع محدد ابعت تفاصيله لفريقنا على واتساب.';
+}
+function submitChat(text){
+ const clean=text.trim();if(!clean)return;
+ addMessage(clean,'user');input.value='';
+ const reply=answerQuestion(clean);setTimeout(()=>addMessage(reply,'bot'),180);
+}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();submitChat(input.value);});
+document.querySelectorAll('[data-question]').forEach(b=>b.addEventListener('click',()=>{
+ const key=b.dataset.question;
+ const prompts={services:lang==='en'?'What services do you offer?':'ايه الخدمات اللي بتقدموها؟',quote:lang==='en'?'I want to request a quote':'عايز أطلب عرض سعر',location:lang==='en'?'Where is your workshop?':'عنوان الورشة فين؟',whatsapp:lang==='en'?'How can I contact you on WhatsApp?':'عايز اتواصل معاكم واتساب'};
+ submitChat(prompts[key]);
+ if(key==='whatsapp'){
+  const links=document.createElement('div');links.className='chat-msg bot';
+  links.innerHTML='<a href="https://wa.me/201027741288" target="_blank" rel="noopener" style="color:#e0c493;text-decoration:underline">01027741288 · WhatsApp</a><br><a href="https://wa.me/201229998738" target="_blank" rel="noopener" style="color:#e0c493;text-decoration:underline">01229998738 · WhatsApp</a>';
+  messages.appendChild(links);messages.scrollTop=messages.scrollHeight;
+ }
+}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeGallery();panel.classList.remove('open');}});
 </script>
 </body></html>
