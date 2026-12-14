@@ -297,7 +297,25 @@ footer{border-top:1px solid #ffffff0b}
   .whatsapp-float svg{width:25px;height:25px}
 }
 
-</style>
+
+/* V9 — owner-supplied real portfolio photography */
+.inspiration-grid{grid-auto-flow:dense;align-items:stretch}
+.inspiration-grid figure{min-height:250px}
+.inspiration-grid figure:nth-child(4n+2){min-height:300px}
+.inspiration-grid figure:nth-child(5n){grid-column:span 2}
+.inspiration-grid img{object-position:center}
+.inspiration-grid figure:after{content:"";position:absolute;inset:0;border:1px solid #e0c49322;pointer-events:none;transition:border-color .35s}
+.inspiration-grid figure:hover:after{border-color:#e0c493aa}
+.visual img{object-position:center}
+@media(max-width:850px){
+ .inspiration-grid figure:nth-child(5n){grid-column:auto}
+ .inspiration-grid figure{min-height:210px}
+}
+@media(max-width:600px){
+ .inspiration-grid figure{min-height:175px}
+ .inspiration-grid figure:nth-child(4n+2){min-height:210px}
+}
+\n</style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -315,11 +333,11 @@ footer{border-top:1px solid #ffffff0b}
 <p class="lead" data-ar="من أول ترابيزة لآخر تفصيلة في المكان — بنجهّز أثاث المطاعم والكافيهات، ونجدّد ونرمّم اللي محتاج يرجع بأفضل صورة. شغل عملي، حضور قوي، وتشطيب يليق باسمك." data-en="From the first table to the final detail — restaurant and café furniture, restoration and repair. Practical work, a strong visual identity and finishing made for your space.">من أول ترابيزة لآخر تفصيلة في المكان — بنجهّز أثاث المطاعم والكافيهات، ونجدّد ونرمّم اللي محتاج يرجع بأفضل صورة. شغل عملي، حضور قوي، وتشطيب يليق باسمك.</p>
 <div class="cta"><a class="btn gold" href="#contact" data-ar="ابدأ مشروعك معنا" data-en="START YOUR PROJECT">ابدأ مشروعك معنا</a><a class="btn outline" href="#work" data-ar="اكتشف أعمالنا" data-en="EXPLORE OUR WORK">اكتشف أعمالنا</a></div>
 </div>
-<div class="visual" aria-label="Illustrative restaurant furniture interior"><img src="gallery-luxury-restaurant.jpg" alt="صورة إلهامية توضيحية لتصميم مطعم وأثاث فاخر"><div class="visual-label"><strong>ATTA ZAHRAN</strong><span>CRAFT · DETAIL · QUALITY</span></div></div>
+<div class="visual" aria-label="Real furniture project photography"><img src="new-work-11.jpg" alt="جلسة مطعم منفذة بأثاث حقيقي"><div class="visual-label"><strong>ATTA ZAHRAN</strong><span>CRAFT · DETAIL · QUALITY</span></div></div>
 </div>
 <div class="marquee"><div><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span><span>FURNITURE DESIGN</span><span>RESTAURANT FIT-OUT</span><span>REPAIR & RESTORATION</span><span>ATTA ZAHRAN</span></div></div>
 <section id="about"><div class="wrap aboutgrid">
-<div class="aboutvisual"><img src="gallery-workshop.jpg" alt="لقطة إلهامية توضح تفاصيل العمل في ورشة الأثاث"><b>ATTA ZAHRAN</b><span class="aboutvisual-tag">CRAFTED WITH PURPOSE</span></div>
+<div class="aboutvisual"><img src="new-work-05.jpg" alt="ركنة من أعمال الورشة"><b>ATTA ZAHRAN</b><span class="aboutvisual-tag">CRAFTED WITH PURPOSE</span></div>
 <div class="about"><div class="eyebrow" data-ar="عن العلامة" data-en="THE BRAND">عن العلامة</div><h2 data-ar="خبرة في تفاصيل المكان." data-en="A focus on every detail.">خبرة في تفاصيل المكان.</h2><p data-ar="محمد عطا زهران يقدم خدمات أثاث وتجهيز المطاعم والكافيهات، بداية من الترابيزات والكراسي وحتى الصيانة والتصليح والتجديد. نؤمن أن الأثاث الجيد يجمع بين الشكل العملي والاهتمام بالتفاصيل." data-en="Mohamed Atta Zahran provides furniture solutions for restaurants and cafés, from tables and chairs to maintenance, repair and refurbishment. We believe good furniture brings together practical function and attention to detail.">محمد عطا زهران يقدم خدمات أثاث وتجهيز المطاعم والكافيهات، بداية من الترابيزات والكراسي وحتى الصيانة والتصليح والتجديد. نؤمن أن الأثاث الجيد يجمع بين الشكل العملي والاهتمام بالتفاصيل.</p></div>
 </div></section>
 <section id="services"><div class="wrap">
@@ -330,27 +348,15 @@ footer{border-top:1px solid #ffffff0b}
 <article class="service"><div class="index">03 / RESTORE</div><h3 data-ar="صيانة وتصليح وتجديد" data-en="Repair & Refurbishment">صيانة وتصليح وتجديد</h3><p data-ar="إصلاح الأثاث وتجديده وترميمه للمساعدة في الحفاظ على جودته ومظهره." data-en="Repairing, refurbishing and restoring furniture to help maintain its quality and appearance.">إصلاح الأثاث وتجديده وترميمه للمساعدة في الحفاظ على جودته ومظهره.</p></article>
 </div></div></section>
 <section id="work"><div class="wrap">
-<div class="head"><div><div class="eyebrow" data-ar="مشاريع مختارة" data-en="SELECTED PROJECTS">مشاريع مختارة</div><h2 data-ar="سابقة الأعمال" data-en="Selected Work">سابقة الأعمال</h2></div><p data-ar="نماذج من أعمالنا الفعلية في تجهيز المطاعم وتنفيذ الأثاث." data-en="Selected examples of our real restaurant fit-out and furniture work.">نماذج من أعمالنا الفعلية في تجهيز المطاعم وتنفيذ الأثاث.</p></div>
+<div class="head"><div><div class="eyebrow" data-ar="مشاريع مختارة" data-en="SELECTED PROJECTS">مشاريع مختارة</div><h2 data-ar="سابقة الأعمال" data-en="Selected Work">سابقة الأعمال</h2></div><p data-ar="نماذج من أعمالنا الفعلية في تجهيز المطاعم وتنفيذ الأثاث." data-en="Selected examples of our real restaurant fit-out and furniture work.">نماذج من الأثاث والتجهيزات والأعمال الخشبية والتنجيد.</p></div>
 <div class="projects">
 <article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع أكلة سمك"><img src="project-aklet-samak.jpg" alt="صورة حقيقية من مشروع أكلة سمك"><div class="project-top"><span>01</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>أكلة سمك</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
 <article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع Shaslik"><img src="project-shaslik.jpg" alt="صورة حقيقية من مشروع Shaslik"><div class="project-top"><span>02</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>Shaslik</h3><p data-ar="أعمال أثاث وتجهيز" data-en="Furniture and fit-out work">أعمال أثاث وتجهيز</p></div></article>
 <article class="project" tabindex="0" role="button" aria-label="عرض صورة مشروع سفير الشام"><img src="project-safir-alsham.jpg" alt="صورة حقيقية من مشروع سفير الشام"><div class="project-top"><span>03</span><span>RESTAURANT</span></div><div class="project-bottom"><h3>سفير الشام</h3><p data-ar="أعمال تأسيس وتجهيز" data-en="Restaurant setup work">أعمال تأسيس وتجهيز</p></div></article>
 </div></div></section>
 <section id="visual-gallery"><div class="wrap">
-<div class="head"><div><div class="eyebrow">OUR REAL WORK</div><h2 data-ar="معرض الشغل" data-en="Our Work Gallery">معرض الشغل</h2></div></div>
-<div class="inspiration-grid">
-<figure><img src="work-gallery-01.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-02.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-03.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-04.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-05.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-06.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-07.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-08.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-09.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-10.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-<figure><img src="work-gallery-11.jpg" alt="صورة من معرض الأعمال" loading="lazy"></figure>
-</div></div></section>
+<div class="head"><div><div class="eyebrow">REAL WORK · REAL DETAILS</div><h2 data-ar="من أعمالنا" data-en="Selected Work">من أعمالنا</h2></div></div>
+<div class="inspiration-grid"><figure><img src="work-gallery-01.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-02.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-03.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-04.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-05.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-06.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-07.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-08.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-09.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-10.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="work-gallery-11.jpg" alt="صورة من أعمال الأثاث والتجهيز" loading="lazy"></figure>\n<figure><img src="new-work-01.jpg" alt="طقم سفرة بتفاصيل كلاسيكية" loading="lazy"></figure>\n<figure><img src="new-work-02.jpg" alt="سرير بتصميم فاخر وتفاصيل ذهبية" loading="lazy"></figure>\n<figure><img src="new-work-03.jpg" alt="وحدة دولاب خشبية" loading="lazy"></figure>\n<figure><img src="new-work-04.jpg" alt="باب خشبي بتشطيب كلاسيكي" loading="lazy"></figure>\n<figure><img src="new-work-05.jpg" alt="ركنة بتنجيد وألوان مميزة داخل الورشة" loading="lazy"></figure>\n<figure><img src="new-work-06.jpg" alt="طقم انتريه بتصميم خشبي وقماش فاتح" loading="lazy"></figure>\n<figure><img src="new-work-07.jpg" alt="أعمال خشبية وتجهيزات داخلية" loading="lazy"></figure>\n<figure><img src="new-work-08.jpg" alt="كنبة بتفاصيل خشبية" loading="lazy"></figure>\n<figure><img src="new-work-09.jpg" alt="تفاصيل جانبية للكنبة" loading="lazy"></figure>\n<figure><img src="new-work-10.jpg" alt="تفاصيل كرسي بذراعين" loading="lazy"></figure>\n<figure><img src="new-work-11.jpg" alt="جلسة مطعم ببانكيت وكراسي" loading="lazy"></figure>\n<figure><img src="new-work-12.jpg" alt="جلسات خارجية وأثاث حدائق" loading="lazy"></figure>\n<figure><img src="new-work-13.jpg" alt="تجهيز طاولات وكراسي داخل مطعم" loading="lazy"></figure></div></div></section>
 
 
 
@@ -492,9 +498,11 @@ const progress=document.getElementById('scrollProgress');
 function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';}
 window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
 const range=document.getElementById('compareRange'), overlay=document.getElementById('compareOverlay'), line=document.getElementById('compareLine');
-function setCompare(v){overlay.style.width=v+'%';line.style.left=v+'%';const im=overlay.querySelector('img');im.style.width=document.getElementById('compareBox').clientWidth+'px';}
-window.addEventListener('resize',()=>setCompare(range.value));
-range.addEventListener('input',e=>setCompare(e.target.value));setCompare(range.value);
+if(range && overlay && line){
+ function setCompare(v){overlay.style.width=v+'%';line.style.left=v+'%';const im=overlay.querySelector('img');if(im)im.style.width=document.getElementById('compareBox').clientWidth+'px';}
+ window.addEventListener('resize',()=>setCompare(range.value));
+ range.addEventListener('input',e=>setCompare(e.target.value));setCompare(range.value);
+}
 if(matchMedia('(hover:hover) and (pointer:fine)').matches){
  const visual=document.querySelector('.visual');
  visual.addEventListener('mousemove',e=>{const r=visual.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;visual.style.transform=`perspective(1000px) rotateY(${x*3}deg) rotateX(${-y*3}deg)`;});
