@@ -21,7 +21,12 @@ section{padding:100px 0;border-bottom:1px solid #ffffff12}.head{display:flex;ali
 .aboutgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.aboutvisual{height:330px;background:linear-gradient(135deg,#30291e,#151613);border:1px solid #79613e;display:flex;align-items:center;justify-content:center;position:relative}.aboutvisual:before{content:"";position:absolute;width:68%;height:68%;border:1px solid #c6a36b80;transform:rotate(45deg)}.aboutvisual b{z-index:1;font:800 38px Manrope;letter-spacing:3px;color:#dfc18c}.about p{color:#bcb7ac;line-height:2.2;font-size:14px;max-width:600px}
 .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.project{min-height:310px;background:#191a17;border:1px solid #ffffff16;display:flex;flex-direction:column;justify-content:space-between;padding:25px;position:relative;overflow:hidden}.project img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.48);transition:transform .45s}.project:hover img{transform:scale(1.06)}.project:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0b0c0bed,transparent 75%);z-index:0}.project-top,.project-bottom{z-index:2}.project:before{content:"";position:absolute;width:210px;height:210px;border:1px solid #c6a36b45;border-radius:50%;top:48px;left:-70px}.project:nth-child(2):before{border-radius:0;transform:rotate(35deg)}.project:nth-child(3):before{border-radius:0 80px 0 80px;transform:rotate(35deg)}.project-top,.project-bottom{position:relative;z-index:1}.project-top{display:flex;justify-content:space-between;color:var(--gold);font:800 10px Manrope;letter-spacing:2px}.project h3{font-size:25px;margin:0 0 7px}.project p{font-size:12px;color:#aaa397;margin:0;line-height:1.9}
 .contactbox{background:linear-gradient(110deg,#2b251b,#171815);border:1px solid #806943;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contactbox h2{font-size:clamp(28px,4vw,42px);margin:10px 0}.contactbox p{color:#bdb5a6;font-size:13px}.phones{display:flex;flex-direction:column;gap:11px;min-width:245px}.phones a{background:var(--gold);color:#171611;text-align:center;padding:14px;font:800 12px Manrope;direction:ltr}.phones a:hover{background:var(--gold2)}.address-card{margin-top:14px;border:1px solid #806943;padding:15px 18px;color:#eee9df;font-size:13px;line-height:1.9}.address-card strong{display:block;color:var(--gold2);font-size:11px;letter-spacing:1px;margin-bottom:4px}.address-card a{display:inline-block;color:var(--gold2);text-decoration:underline;text-underline-offset:4px;margin-top:5px}
-footer{padding:28px 0;color:#827d73;font:700 9px Manrope;letter-spacing:1.4px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer{padding:28px 0;color:#827d73;font:700 9px Manrope;letter-spacing:1.4px}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.social-links{display:flex;align-items:center;gap:10px;letter-spacing:0}
+.social-links a{width:38px;height:38px;border:1px solid #806943;border-radius:50%;display:grid;place-items:center;color:var(--gold2);transition:transform .25s,background .25s,border-color .25s,color .25s}
+.social-links a:hover{transform:translateY(-4px);background:var(--gold);border-color:var(--gold);color:#171611}
+.social-links svg{width:18px;height:18px;display:block}
+.social-links a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 body.en{font-family:Manrope,"Cairo",sans-serif}body.en .hero h1{letter-spacing:-2px}body.en .lead,body.en .head p,body.en .service p,body.en .about p,body.en .project p,body.en .contactbox p{line-height:1.9}body.en .visual-label{right:auto;left:42px}body.en .project-top{letter-spacing:2px}
 @media(max-width:850px){.navlinks{display:none}.hero{grid-template-columns:1fr;gap:32px;padding:55px 0 65px}.visual{height:350px}.table-shape{transform:scale(.78) skewY(-12deg);transform-origin:left top;left:13%;top:23%}.chair{top:48%}.services,.projects{grid-template-columns:1fr}.aboutgrid{grid-template-columns:1fr;gap:28px}.aboutvisual{height:230px}.head{display:block}.head p{margin-top:14px}.contactbox{display:block;padding:30px}.phones{margin-top:22px}.marquee div{justify-content:flex-start;min-width:800px}}
 
@@ -481,7 +486,16 @@ section{padding-top:clamp(76px,9vw,118px);padding-bottom:clamp(76px,9vw,118px)}
  <div class="chat-note" data-ar="ATTA AI — مساعد فوري للتعريف بالخدمات وتجهيز استفسارك. عند طلب تسعير أو تفاصيل خاصة، يحوّلك لفريقنا على واتساب." data-en="ATTA AI — instant help with services and enquiries. For project-specific pricing, connect with our team on WhatsApp.">ATTA AI — مساعد فوري للتعريف بالخدمات وتجهيز استفسارك. عند طلب تسعير أو تفاصيل خاصة، يحوّلك لفريقنا على واتساب.</div>
 </aside>
 
-<footer><div class="wrap foot"><span>© <span id="year"></span> MOHAMED ATTA ZAHRAN</span><span>FURNITURE · RESTAURANTS · REFURBISHMENT</span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> MOHAMED ATTA ZAHRAN</span>
+<div class="social-links" aria-label="Social media">
+ <a href="https://www.tiktok.com/@user8312619305598?_r=1&amp;_t=ZS-9CEIluh9IRC" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.6 7.2a6.8 6.8 0 0 1-4.2-1.5v8.1a6.1 6.1 0 1 1-5.3-6.05v3.2a2.95 2.95 0 1 0 2.1 2.83V2.5h3.2c.2 2.05 1.7 3.7 4.2 4.05v.65Z"/></svg>
+ </a>
+ <a href="https://www.facebook.com/maznwsmndazhran" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8.2h2.8l.42-3.2H13.5V7.55c0-.93.26-1.56 1.6-1.56h1.7V3.12A22 22 0 0 0 14.32 3c-2.46 0-4.14 1.5-4.14 4.27V9.6H7.4v3.2h2.78V21h3.32Z"/></svg>
+ </a>
+</div>
+<span>FURNITURE · RESTAURANTS · REFURBISHMENT</span></div></footer>
 
 <script>
 const btn=document.getElementById('langBtn');
