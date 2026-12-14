@@ -1,13 +1,15 @@
-MOHAMED ATTA ZAHRAN — V9 Real Portfolio Update
+MOHAMED ATTA ZAHRAN — V10
 
-Upload the contents of this folder to the root of the existing GitHub Pages repository.
-Keep a backup of the previous version before replacing files.
+This package contains the updated bilingual website and all local image assets.
 
-The gallery includes the existing portfolio images plus 13 owner-supplied photographs.
-The two story screenshots were cropped to the furniture photo area to remove the social-media interface.
-The homepage hero, workshop visual and featured work cards now use owner-supplied photographs.
-Restaurant/client names have been removed from the featured work section for now.
+Updates:
+- Full-screen cinematic hero image using new-work-11.jpg.
+- Gallery layout rebuilt to prevent blank grid holes; all 24 gallery photos are included.
+- Existing project names, contact numbers, WhatsApp links, address, and ATTA AI assistant are preserved.
+- All image references were checked against files in this package.
 
-To add future photos: add optimized image files to this folder, then add matching <figure><img ...></figure> entries inside .inspiration-grid in index.html. Use descriptive alt text and do not add a client name unless approved.
-
-ATTA AI currently provides guided local answers and WhatsApp handoff. A real generative AI/WhatsApp bot requires a secure backend and API integration.
+Upload:
+1. Extract this ZIP on your device.
+2. Upload/replace the website files in the root of the existing GitHub repository.
+3. Keep index.html and all JPG files together in the repository root.
+4. Wait for GitHub Pages to publish, then refresh the site. If the old version remains, clear the browser cache or open in a private tab.
